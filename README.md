@@ -85,24 +85,24 @@ Everything profiled for TrueLayer is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/truelayer/](https://apis.io/graphqls/truelayer/truelayer-graphql/)
+- [Truelayer Webhooks](https://apis.io/asyncapis/truelayer/truelayer-webhooks/)
 
 #### MCP servers (2)
 
 Model Context Protocol servers that expose the API to agents.
 
 - [MCP Server](https://apis.io/servers/truelayer/mcp-server/)
-- [truelayer](https://apis.io/servers/truelayer/truelayer/)
+- [Moved to /providers/truelayer/](https://apis.io/servers/truelayer/truelayer/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Truelayer Agentic Access](https://apis.io/agentic-access/truelayer/truelayer-agentic-access/)
+- [TrueLayer Agentic Access](https://apis.io/agentic-access/truelayer/truelayer-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -114,7 +114,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Truelayer Payment Structure](https://apis.io/json-structure/truelayer/truelayer-payment-structure/)
+- [TrueLayer Payment Structure](https://apis.io/json-structure/truelayer/truelayer-payment-structure/)
 
 #### JSON-LD (1)
 
@@ -132,8 +132,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Truelayer Create Mandate Example](https://apis.io/examples/truelayer/truelayer-create-mandate-example/)
-- [Truelayer Create Payment Example](https://apis.io/examples/truelayer/truelayer-create-payment-example/)
+- [TrueLayer Create Mandate Example](https://apis.io/examples/truelayer/truelayer-create-mandate-example/)
+- [TrueLayer Create Payment Example](https://apis.io/examples/truelayer/truelayer-create-payment-example/)
 
 #### Collections (11)
 
@@ -162,28 +162,28 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Truelayer Authentication](https://apis.io/security/truelayer/truelayer-authentication/)
-- [Truelayer Domain Security](https://apis.io/security/truelayer/truelayer-domain-security/)
-- [Truelayer Trust Center](https://apis.io/security/truelayer/truelayer-trust-center/)
-- [Truelayer Vulnerability Disclosure](https://apis.io/security/truelayer/truelayer-vulnerability-disclosure/)
+- [TrueLayer Authentication](https://apis.io/security/truelayer/truelayer-authentication/)
+- [TrueLayer Domain Security](https://apis.io/security/truelayer/truelayer-domain-security/)
+- [TrueLayer Trust Center](https://apis.io/security/truelayer/truelayer-trust-center/)
+- [TrueLayer Vulnerability Disclosure](https://apis.io/security/truelayer/truelayer-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Truelayer Plans Pricing](https://apis.io/plans/truelayer/truelayer-plans-pricing/)
+- [TrueLayer Plans Pricing](https://apis.io/plans/truelayer/truelayer-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Truelayer Rate Limits](https://apis.io/rate-limits/truelayer/truelayer-rate-limits/)
+- [TrueLayer Rate Limits](https://apis.io/rate-limits/truelayer/truelayer-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Truelayer Finops](https://apis.io/finops/truelayer/truelayer-finops/)
+- [TrueLayer Finops](https://apis.io/finops/truelayer/truelayer-finops/)
 
 ## Where to find this API
 
@@ -191,25 +191,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://truelayer.com/)
 - [Documentation](https://docs.truelayer.com/)
+- [Getting started](https://docs.truelayer.com/docs/quickstart-guides)
 - [API reference](https://docs.truelayer.com/reference)
+- [Sign up](https://truelayer.com/signup-plus/)
+- [Support](https://support.truelayer.com/hc/en-us)
 - [Changelog](https://docs.truelayer.com/changelog)
 - [Blog](https://truelayer.com/blog/)
+- [Security](https://truelayer.com/security/)
+- [Compliance](https://trust.truelayer.com/)
+- [Terms of service](https://truelayer.com/ch/legal/nutzungsbedingungen-fur-endbenutzer/)
+- [Privacy policy](https://truelayer.com/legal/privacy/)
 - [GitHub](https://github.com/TrueLayer)
+- [Status](https://status.truelayer.com/)
 
 ## API Evangelist rating
 
-**Kin Score 43.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 58.5 |
 | Contract governance | 27.3 |
-| Operational transparency | 32.9 |
-| Developer ergonomics | 51.2 |
-| Access clarity | 15.8 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 38.6** — agent-ready
+**Agent readiness 40.4** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -219,10 +227,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -234,6 +242,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 25.2** — Banking & Open Finance
 
