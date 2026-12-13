@@ -96,7 +96,7 @@ Event-driven and webhook contracts.
 Model Context Protocol servers that expose the API to agents.
 
 - [MCP Server](https://apis.io/servers/truelayer/mcp-server/)
-- [Moved to /providers/truelayer/](https://apis.io/servers/truelayer/truelayer/)
+- [truelayer](https://apis.io/servers/truelayer/truelayer/)
 
 #### Agentic access (1)
 
